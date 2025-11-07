@@ -39,8 +39,7 @@ public class Registro {
                 return sensori[i].getCoordinate();
             }
         }
-
-
+        return null;
     }
 
 }
