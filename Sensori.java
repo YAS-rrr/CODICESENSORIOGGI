@@ -1,7 +1,15 @@
 import java.util.Date;
 
 public class Sensori {
-    private int id;
+    private Coordinate coordinate;
+
+    public Coordinate getCoordinate() {
+        return coordinate;
+    }
+
+    public void setCoordinate(Coordinate coordinate) {
+        this.coordinate = coordinate;
+    }
 
     private Date datasostituzionebatteria;
     private Date ultimasostituzionebatteria;
@@ -30,10 +38,11 @@ public class Sensori {
     public Date getUltimasostituzionebatteria() {
         return ultimasostituzionebatteria;
     }
-    public Sensori(Date ultimasostituzionebatteria, String iPV4, Date datasostituzionebatteria) {
+    public Sensori(Date ultimasostituzionebatteria, String iPV4, Date datasostituzionebatteria,Coordinate coordinate) {
         this.datasostituzionebatteria = ultimasostituzionebatteria;
         this.iPV4 = iPV4;
         this.datasostituzionebatteria = datasostituzionebatteria;
+        this.coordinate = coordinate;
     }
 
 

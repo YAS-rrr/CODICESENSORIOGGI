@@ -1,5 +1,5 @@
 public class Coordinate {
-    private int id;
+
 
     private float longitude;
     private float latitudine;
@@ -17,6 +17,7 @@ public class Coordinate {
     }
 
     public float getLatitude() {
+
         return latitudine;
     }
 
